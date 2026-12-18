@@ -2,7 +2,7 @@
 
 A collection of offline-capable progressive web apps (PWAs) for field data collection, monitoring, and management on Afforestation, Reforestation and Revegetation (ARR) carbon projects in India, verified under Verra VCS VM0047.
 
-**Suite launcher:** https://forestsoil.github.io/ARRmapper/
+**Suite launcher:**  https://asha1data-cell.github.io/Surveymanager/
 
 ---
 
